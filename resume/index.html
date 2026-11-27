@@ -1,0 +1,171 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#e8f2fc">
+  <title>Vladislav Salenikov — Resume</title>
+  <!-- Буква R нарисована прямо во встроенном SVG в HTML; отдельный файл-картинка не нужен. -->
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%232563eb'/%3E%3Ctext x='50%25' y='52%25' dominant-baseline='middle' text-anchor='middle' font-family='Arial,sans-serif' font-size='43' font-weight='700' fill='white'%3ER%3C/text%3E%3C/svg%3E">
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <div class="toolbar" aria-label="Resume controls">
+    <button class="tool-button" id="themeToggle" type="button" aria-label="Switch color theme">
+      <span class="button-icon" aria-hidden="true">◐</span>
+      <span class="button-label">Theme</span>
+    </button>
+    <button class="tool-button" id="printButton" type="button">
+      <span class="button-icon" aria-hidden="true">↧</span>
+      <span class="button-label">Save as PDF</span>
+    </button>
+  </div>
+
+  <div class="resume-page">
+    <aside class="sidebar">
+      <header class="profile-header reveal">
+        <h1>Vladislav Salenikov</h1>
+        <ul class="roles">
+          <li>Junior DevOps Engineer</li>
+          <li>System Administrator</li>
+        </ul>
+      </header>
+
+      <section class="sidebar-section summary reveal">
+        <h2>Summary</h2>
+        <p>I have 2.5 years of experience as a System Administrator. I am learning DevOps and Backend Development.</p>
+        <p>My experience includes data automation, user support, network monitoring, basic network design, and backup management.</p>
+        <p>I am working with Docker, Flask, SQL, and MySQL. I am also improving my knowledge of network infrastructure and VPS/VDS management.</p>
+      </section>
+
+      <section class="contacts-wrapper reveal">
+        <h2>Contacts</h2>
+        <div class="contacts-list">
+          <div class="contact-item">
+            <strong>Email</strong>
+            <div class="contact-line">
+              <a href="mailto:vlad.devops.admin@gmail.com">vlad.devops.admin@gmail.com</a>
+              <button class="copy-button" type="button" data-copy="vlad.devops.admin@gmail.com" aria-label="Copy email">Copy</button>
+            </div>
+          </div>
+          <div class="contact-item">
+            <strong>Telegram</strong>
+            <a href="https://t.me/human_root" target="_blank" rel="noopener noreferrer">@human_root</a>
+          </div>
+          <div class="contact-item">
+            <strong><a class="linkedin-link" href="https://www.linkedin.com/in/vladislav-salenikov-9c308064ar" target="_blank" rel="noopener noreferrer">LinkedIn</a></strong>
+            <a href="https://www.linkedin.com/in/vladislav-salenikov-9c308064ar" target="_blank" rel="noopener noreferrer">linkedin.com/in/vladislav-salenikov-9c308064ar</a>
+          </div>
+        </div>
+      </section>
+
+      <section class="sidebar-section reveal">
+        <h2>Languages</h2>
+        <div class="languages">
+          <div class="lang-row"><span>Ukrainian</span><span>Native</span></div>
+          <div class="lang-row"><span>English</span><span>B1</span></div>
+          <div class="lang-row"><span>Spanish</span><span>A2</span></div>
+        </div>
+      </section>
+    </aside>
+
+    <main class="main-content">
+      <section class="skills-section reveal">
+        <div class="section-heading">
+          <h2>Technical Skills</h2>
+          <span class="section-kicker">TOOLS &amp; TECHNOLOGIES</span>
+        </div>
+        <div class="skills-list" id="skillsList">
+          <article class="skill-item">
+            <div class="skill-icon"><img src="image/1.png" alt="Docker logo"></div>
+            <div class="skill-text"><h3>Docker</h3><p>Containers, images, volumes and Docker Compose.</p></div>
+          </article>
+          <article class="skill-item">
+            <div class="skill-icon"><img src="image/2.png" alt="Bash logo"></div>
+            <div class="skill-text"><h3>Bash</h3><p>Shell commands, scripts and Linux automation.</p></div>
+          </article>
+          <article class="skill-item">
+            <div class="skill-icon"><img src="image/3.png" alt="AI tools icon"></div>
+            <div class="skill-text"><h3>AI Tools</h3><p>Claude, ChatGPT, Gemini, DeepSeek — for code assistance, debugging, documentation and task automation.</p></div>
+          </article>
+          <article class="skill-item">
+            <div class="skill-icon"><img src="image/4.png" alt="Python logo"></div>
+            <div class="skill-text"><h3>Python</h3><p>Python development with Flask and API basics.</p></div>
+          </article>
+          <article class="skill-item">
+            <div class="skill-icon"><img src="image/5.png" alt="Git logo"></div>
+            <div class="skill-text"><h3>Git / GitHub</h3><p>Version control, GitHub, and basic workflow.</p></div>
+          </article>
+          <article class="skill-item">
+            <div class="skill-icon"><img src="image/6.png" alt="MySQL logo"></div>
+            <div class="skill-text"><h3>MySQL</h3><p>Relational database management, data storage and phpMyAdmin.</p></div>
+          </article>
+          <article class="skill-item">
+            <div class="skill-icon"><img src="image/7.png" alt="SQL icon"></div>
+            <div class="skill-text"><h3>SQL</h3><p>Writing complex queries, joins, and database structuring.</p></div>
+          </article>
+          <article class="skill-item">
+            <div class="skill-icon"><img src="image/8.png" alt="Linux logo"></div>
+            <div class="skill-text"><h3>Linux</h3><p>Ubuntu, Linux terminal and command-line tools.</p></div>
+          </article>
+        </div>
+      </section>
+
+      <section class="section-block reveal">
+        <div class="section-heading">
+          <h2>Experience</h2>
+          <span class="section-kicker">WORK HISTORY</span>
+        </div>
+        <article class="experience-item">
+          <div class="experience-header"><h3>Project: Web Development &amp; Maintenance (2026)</h3></div>
+          <ul>
+            <li>Updated static HTML pages</li>
+            <li>Modified WordPress websites based on provided designs</li>
+            <li>Developed simple web applications using Python and Flask</li>
+            <li>Connected Flask applications to MySQL databases</li>
+            <li>Worked with Docker containers to run web applications and services</li>
+          </ul>
+        </article>
+        <article class="experience-item">
+          <div class="experience-header">
+            <h3>System Administrator</h3>
+            <h4>Project: Lead Generation Service (2023 – 2025)</h4>
+          </div>
+          <ul>
+            <li>Monitored and maintained the network infrastructure</li>
+            <li>Provided technical support to 20+ users</li>
+            <li>Configured IP addressing and basic network settings</li>
+            <li>Managed backups of internal server directories</li>
+            <li>Performed initial VPS setup and configuration, generated SSH keys and configured secure remote access</li>
+            <li>Installed and configured Docker containers</li>
+            <li>Worked with MySQL and executed SQL queries</li>
+            <li>Automated data collection and processing using AI tools</li>
+            <li>Maintained technical documentation and prepared reports</li>
+          </ul>
+        </article>
+      </section>
+
+      <section class="section-block reveal">
+        <div class="section-heading">
+          <h2>Education &amp; Training</h2>
+          <span class="section-kicker">COURSES</span>
+        </div>
+        <div class="education-item">
+          <ul>
+            <li><span class="edu-title">IT Courses (DevOps)</span>, 2026 — Docker, Python, SQL, MySQL, Bash</li>
+            <li><span class="edu-title">BYTE Factory</span>, 2022 — Basic Networking, Computer Hardware, Routers and Network Devices</li>
+            <li><span class="edu-title">ORT</span>, 2019 — Web Development Course: HTML, CSS, JavaScript</li>
+          </ul>
+        </div>
+      </section>
+
+      <footer class="resume-footer">
+        <span>Vladislav Salenikov</span>
+        <span>Resume <span id="currentYear">2026</span></span>
+      </footer>
+    </main>
+  </div>
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+</body>
+</html>
