@@ -1,0 +1,277 @@
+:root {
+  color-scheme: light;
+  --text: #111111;
+  --muted: #555555;
+  --heading: #2f5796;
+  --paper: #ffffff;
+  --screen: #f1f2f4;
+  --rule: #2f5796;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html {
+  background: var(--screen);
+}
+
+body {
+  margin: 0;
+  color: var(--text);
+  background: var(--screen);
+  font-family: Arial, Helvetica, sans-serif;
+  font-size: 10.5pt;
+  line-height: 1.32;
+  -webkit-font-smoothing: antialiased;
+}
+
+.toolbar {
+  width: min(210mm, calc(100% - 32px));
+  margin: 18px auto 10px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+}
+
+.toolbar-hint {
+  color: var(--muted);
+  font-size: 9pt;
+}
+
+.print-button {
+  appearance: none;
+  border: 1px solid #b8bec8;
+  border-radius: 4px;
+  padding: 8px 13px;
+  color: #222222;
+  background: #ffffff;
+  font: inherit;
+  font-size: 9pt;
+  cursor: pointer;
+}
+
+.print-button:hover {
+  border-color: #777f8b;
+  background: #f8f9fb;
+}
+
+.print-button:focus-visible {
+  outline: 2px solid var(--heading);
+  outline-offset: 2px;
+}
+
+.resume-page {
+  width: 210mm;
+  min-height: 297mm;
+  margin: 0 auto 24px;
+  padding: 16mm 17mm 15mm;
+  background: var(--paper);
+  box-shadow: 0 2px 14px rgba(0, 0, 0, 0.08);
+}
+
+.resume-header {
+  margin: 0 0 15px;
+}
+
+.resume-header h1 {
+  margin: 0 0 2px;
+  color: #203d6e;
+  font-size: 25pt;
+  line-height: 1.12;
+  font-weight: 700;
+  letter-spacing: -0.35px;
+}
+
+.headline {
+  margin: 0 0 2px;
+  font-size: 13.2pt;
+  line-height: 1.25;
+  font-weight: 700;
+}
+
+.contact-line {
+  margin: 0;
+  font-size: 10.8pt;
+  line-height: 1.35;
+}
+
+.contact-line a {
+  color: inherit;
+  text-decoration: none;
+}
+
+.contact-line a:hover {
+  text-decoration: underline;
+}
+
+.contact-separator {
+  display: inline-block;
+  margin: 0 7px;
+  color: #777777;
+}
+
+.resume-section {
+  margin: 0 0 13px;
+  break-inside: auto;
+}
+
+.section-title {
+  margin: 0 0 7px;
+  padding: 0 0 3px;
+  color: var(--heading);
+  border-bottom: 1px solid var(--rule);
+  font-size: 13.2pt;
+  line-height: 1.2;
+  font-weight: 700;
+}
+
+.section-content {
+  margin: 0;
+}
+
+.summary-text p {
+  margin: 0 0 8px;
+}
+
+.summary-text p:last-child {
+  margin-bottom: 0;
+}
+
+.bullet-list {
+  margin: 0;
+  padding-left: 21px;
+}
+
+.bullet-list li {
+  padding-left: 1px;
+  margin: 1px 0;
+}
+
+.skills-list li,
+.education-list li,
+.language-list li {
+  break-inside: avoid;
+}
+
+.experience-entry {
+  margin: 0 0 12px;
+  break-inside: avoid;
+}
+
+.experience-entry:last-child {
+  margin-bottom: 0;
+}
+
+.project-heading {
+  margin: 0 0 3px;
+  font-weight: 700;
+  font-style: italic;
+}
+
+.date {
+  white-space: nowrap;
+}
+
+.role-heading {
+  margin: 0 0 5px;
+  font-size: 11.5pt;
+  line-height: 1.25;
+  font-weight: 700;
+}
+
+.education-list li {
+  margin: 2px 0;
+}
+
+.languages-section {
+  margin-bottom: 0;
+}
+
+@media screen and (max-width: 760px) {
+  html,
+  body {
+    background: #ffffff;
+  }
+
+  .toolbar {
+    width: auto;
+    margin: 12px 16px;
+  }
+
+  .resume-page {
+    width: 100%;
+    min-height: 0;
+    margin: 0;
+    padding: 28px 22px 36px;
+    box-shadow: none;
+  }
+
+  .resume-header h1 {
+    font-size: 23pt;
+  }
+
+  .contact-line {
+    overflow-wrap: anywhere;
+  }
+}
+
+@media print {
+  @page {
+    size: A4;
+    margin: 0;
+  }
+
+  html,
+  body {
+    width: 210mm;
+    margin: 0;
+    padding: 0;
+    background: #ffffff;
+  }
+
+  body {
+    font-size: 10pt;
+    line-height: 1.27;
+    print-color-adjust: exact;
+    -webkit-print-color-adjust: exact;
+  }
+
+  .toolbar {
+    display: none !important;
+  }
+
+  .resume-page {
+    width: 210mm;
+    min-height: 0;
+    margin: 0;
+    padding: 14mm 16mm 13mm;
+    box-shadow: none;
+  }
+
+  .resume-header {
+    margin-bottom: 12px;
+  }
+
+  .resume-section {
+    margin-bottom: 10px;
+  }
+
+  .section-title {
+    margin-bottom: 6px;
+  }
+
+  .summary-text p {
+    margin-bottom: 6px;
+  }
+
+  .experience-entry {
+    margin-bottom: 9px;
+  }
+
+  a {
+    color: inherit;
+    text-decoration: none;
+  }
+}
