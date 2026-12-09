@@ -1,0 +1,307 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title id="meta-title">Helena Lindqvist — Senior Product Designer &amp; Design Systems Lead</title>
+    <meta
+        id="meta-description"
+        name="description"
+        content="Interactive portfolio resume of Helena Lindqvist, Senior Product Designer and Design Systems Lead based in Zurich, Switzerland."
+    >
+    <link
+        rel="icon"
+        type="image/svg+xml"
+        href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Cdefs%3E%3ClinearGradient id='g' x1='0%25' y1='0%25' x2='100%25' y2='100%25'%3E%3Cstop offset='0%25' stop-color='%234f46e5'/%3E%3Cstop offset='100%25' stop-color='%230284c7'/%3E%3C/linearGradient%3E%3C/defs%3E%3Crect width='100' height='100' rx='24' fill='url(%23g)'/%3E%3Ctext x='50' y='64' font-size='44' font-weight='700' font-family='system-ui,sans-serif' fill='%23ffffff' text-anchor='middle'%3EHL%3C/text%3E%3C/svg%3E"
+    >
+    <link rel="stylesheet" href="style.css">
+    <script src="translations.js" defer></script>
+    <script src="script.js" defer></script>
+</head>
+<body>
+    <!-- Ambient Layered Background -->
+    <div class="ambient-canvas" aria-hidden="true">
+        <div class="ambient-orb orb-indigo"></div>
+        <div class="ambient-orb orb-sky"></div>
+        <div class="ambient-orb orb-rose"></div>
+        <div class="ambient-grid"></div>
+    </div>
+
+    <!-- Top Frosted Control Bar -->
+    <header class="top-bar" role="banner">
+        <div class="top-bar-inner">
+            <a href="#top" class="brand-chip" aria-label="Helena Lindqvist">
+                <span class="brand-monogram" id="brand-monogram">HL</span>
+                <span class="brand-text">
+                    <span class="brand-name" id="brand-name">Helena Lindqvist</span>
+                    <span class="brand-status">
+                        <span class="status-dot" aria-hidden="true"></span>
+                        <span id="availability-text">Open to Staff &amp; Lead Roles</span>
+                    </span>
+                </span>
+            </a>
+
+            <nav class="primary-nav" id="primary-nav" aria-label="Resume sections">
+                <a href="#profile" class="nav-link active" data-nav="profile">Profile</a>
+                <a href="#experience" class="nav-link" data-nav="experience">Experience</a>
+                <a href="#projects" class="nav-link" data-nav="projects">Projects</a>
+                <a href="#skills" class="nav-link" data-nav="skills">Skills</a>
+                <a href="#education" class="nav-link" data-nav="education">Education</a>
+            </nav>
+
+            <div class="top-actions">
+                <div class="lang-switcher" role="group" aria-label="Language selection">
+                    <button type="button" class="lang-btn" data-lang="ru" aria-pressed="false">RU</button>
+                    <button type="button" class="lang-btn active" data-lang="en" aria-pressed="true">EN</button>
+                    <button type="button" class="lang-btn" data-lang="ar" aria-pressed="false">AR</button>
+                </div>
+
+                <button type="button" class="pdf-btn" id="pdf-export-btn" aria-label="Export resume as PDF">
+                    <svg class="btn-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                        <path d="M14 3v4a1 1 0 0 0 1 1h4"></path>
+                        <path d="M17 21H7a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h7l5 5v11a2 2 0 0 1-2 2Z"></path>
+                        <path d="M12 17v-6"></path>
+                        <path d="m9.5 14.5 2.5 2.5 2.5-2.5"></path>
+                    </svg>
+                    <span id="pdf-btn-label">Download PDF</span>
+                </button>
+
+                <button
+                    type="button"
+                    class="mobile-menu-btn"
+                    id="mobile-menu-btn"
+                    aria-expanded="false"
+                    aria-controls="mobile-drawer"
+                    aria-label="Open navigation menu"
+                >
+                    <svg class="menu-icon-open" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true">
+                        <line x1="4" y1="7" x2="20" y2="7"></line>
+                        <line x1="4" y1="12" x2="20" y2="12"></line>
+                        <line x1="4" y1="17" x2="20" y2="17"></line>
+                    </svg>
+                    <svg class="menu-icon-close" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true">
+                        <line x1="18" y1="6" x2="6" y2="18"></line>
+                        <line x1="6" y1="6" x2="18" y2="18"></line>
+                    </svg>
+                </button>
+            </div>
+        </div>
+
+        <!-- Mobile Slide Drawer -->
+        <div class="mobile-drawer" id="mobile-drawer" hidden>
+            <nav class="mobile-nav" aria-label="Mobile sections">
+                <a href="#profile" class="mobile-nav-link" data-nav="profile">Profile</a>
+                <a href="#experience" class="mobile-nav-link" data-nav="experience">Experience</a>
+                <a href="#projects" class="mobile-nav-link" data-nav="projects">Projects</a>
+                <a href="#skills" class="mobile-nav-link" data-nav="skills">Skills</a>
+                <a href="#education" class="mobile-nav-link" data-nav="education">Education</a>
+            </nav>
+            <div class="mobile-drawer-actions">
+                <button type="button" class="pdf-btn pdf-btn-mobile" id="pdf-export-mobile-btn">
+                    <svg class="btn-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                        <path d="M14 3v4a1 1 0 0 0 1 1h4"></path>
+                        <path d="M17 21H7a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h7l5 5v11a2 2 0 0 1-2 2Z"></path>
+                        <path d="M12 17v-6"></path>
+                        <path d="m9.5 14.5 2.5 2.5 2.5-2.5"></path>
+                    </svg>
+                    <span id="pdf-btn-mobile-label">Download PDF</span>
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <!-- Main Resume Shell -->
+    <div class="page-shell" id="top">
+        <div class="resume-grid">
+            <!-- Sticky Profile Sidebar -->
+            <aside class="sidebar" id="profile" aria-label="Candidate profile and contact">
+                <div class="glass-card identity-card reveal">
+                    <div class="avatar-frame">
+                        <img
+                            id="candidate-photo"
+                            src="images/candidate-helena.jpg"
+                            alt="Helena Lindqvist"
+                            width="136"
+                            height="136"
+                        >
+                        <span class="avatar-fallback" id="avatar-fallback" hidden>HL</span>
+                    </div>
+
+                    <h1 class="candidate-name" id="candidate-name">Helena Lindqvist</h1>
+                    <p class="candidate-role" id="candidate-role">Senior Product Designer &amp; Design Systems Lead</p>
+
+                    <div class="location-pill">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                            <path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0Z"></path>
+                            <circle cx="12" cy="10" r="3"></circle>
+                        </svg>
+                        <span id="candidate-location">Zurich, Switzerland</span>
+                    </div>
+                </div>
+
+                <!-- Profile Summary -->
+                <section class="glass-card sidebar-card reveal">
+                    <h2 class="sidebar-heading" id="heading-profile">Personal Profile</h2>
+                    <p class="profile-summary" id="profile-summary"></p>
+                </section>
+
+                <!-- Contact Information -->
+                <section class="glass-card sidebar-card reveal">
+                    <h2 class="sidebar-heading" id="heading-contact">Contact Information</h2>
+                    <div class="contact-list">
+                        <div class="contact-row">
+                            <a href="mailto:helena.lindqvist@atelier-ux.ch" class="contact-link" id="contact-email-link">
+                                <span class="contact-icon" aria-hidden="true">
+                                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                                        <rect x="2" y="4" width="20" height="16" rx="2"></rect>
+                                        <path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"></path>
+                                    </svg>
+                                </span>
+                                <span class="contact-meta">
+                                    <span class="contact-label" id="label-email">Email</span>
+                                    <span class="contact-value ltr-value" id="value-email">helena.lindqvist@atelier-ux.ch</span>
+                                </span>
+                            </a>
+                            <button type="button" class="copy-btn" data-copy-target="email" aria-label="Copy email">
+                                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                                    <rect x="9" y="9" width="13" height="13" rx="2"></rect>
+                                    <path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"></path>
+                                </svg>
+                            </button>
+                        </div>
+
+                        <div class="contact-row">
+                            <a href="tel:+41445802491" class="contact-link" id="contact-phone-link">
+                                <span class="contact-icon" aria-hidden="true">
+                                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                                        <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.13.96.37 1.9.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.91.33 1.85.57 2.81.7A2 2 0 0 1 22 16.92z"></path>
+                                    </svg>
+                                </span>
+                                <span class="contact-meta">
+                                    <span class="contact-label" id="label-phone">Phone</span>
+                                    <span class="contact-value ltr-value" id="value-phone">+41 44 580 24 91</span>
+                                </span>
+                            </a>
+                            <button type="button" class="copy-btn" data-copy-target="phone" aria-label="Copy phone">
+                                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                                    <rect x="9" y="9" width="13" height="13" rx="2"></rect>
+                                    <path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"></path>
+                                </svg>
+                            </button>
+                        </div>
+
+                        <div class="contact-row contact-row-static">
+                            <a href="https://lindqvist-design.ch" target="_blank" rel="noopener noreferrer" class="contact-link">
+                                <span class="contact-icon" aria-hidden="true">
+                                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                                        <circle cx="12" cy="12" r="10"></circle>
+                                        <path d="M2 12h20"></path>
+                                        <path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"></path>
+                                    </svg>
+                                </span>
+                                <span class="contact-meta">
+                                    <span class="contact-label" id="label-portfolio">Portfolio</span>
+                                    <span class="contact-value ltr-value" id="value-portfolio">lindqvist-design.ch</span>
+                                </span>
+                            </a>
+                        </div>
+                    </div>
+                </section>
+
+                <!-- Languages -->
+                <section class="glass-card sidebar-card reveal">
+                    <h2 class="sidebar-heading" id="heading-languages">Languages</h2>
+                    <ul class="languages-list" id="languages-list"></ul>
+                </section>
+
+                <!-- Core Competencies -->
+                <section class="glass-card sidebar-card reveal">
+                    <h2 class="sidebar-heading" id="heading-competencies">Core Competencies</h2>
+                    <div class="pill-cloud" id="competencies-list"></div>
+                </section>
+            </aside>
+
+            <!-- Main Content Column -->
+            <main class="main-canvas">
+                <!-- Executive KPI Strip -->
+                <section class="kpi-strip reveal" aria-label="Career highlights" id="kpi-strip"></section>
+
+                <!-- Experience Section -->
+                <section class="glass-card content-section reveal" id="experience">
+                    <div class="section-header">
+                        <span class="section-icon" aria-hidden="true">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                                <rect x="2" y="7" width="20" height="14" rx="2"></rect>
+                                <path d="M16 7V5a2 2 0 0 0-2-2h-4a2 2 0 0 0-2 2v2"></path>
+                            </svg>
+                        </span>
+                        <h2 class="section-title" id="heading-experience">Work Experience</h2>
+                    </div>
+                    <div class="timeline" id="experience-list"></div>
+                </section>
+
+                <!-- Projects Section -->
+                <section class="glass-card content-section reveal" id="projects">
+                    <div class="section-header">
+                        <span class="section-icon" aria-hidden="true">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                                <polygon points="12 2 2 7 12 12 22 7 12 2"></polygon>
+                                <polyline points="2 17 12 22 22 17"></polyline>
+                                <polyline points="2 12 12 17 22 12"></polyline>
+                            </svg>
+                        </span>
+                        <h2 class="section-title" id="heading-projects">Selected Case Studies</h2>
+                    </div>
+                    <div class="projects-grid" id="projects-list"></div>
+                </section>
+
+                <!-- Skills Section -->
+                <section class="glass-card content-section reveal" id="skills">
+                    <div class="section-header section-header-split">
+                        <div class="section-title-group">
+                            <span class="section-icon" aria-hidden="true">
+                                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                                    <path d="M12 20V10"></path>
+                                    <path d="M18 20V4"></path>
+                                    <path d="M6 20v-4"></path>
+                                </svg>
+                            </span>
+                            <h2 class="section-title" id="heading-skills">Skills &amp; Proficiency</h2>
+                        </div>
+                        <div class="filter-pills" id="skill-filters" role="tablist" aria-label="Filter skills"></div>
+                    </div>
+                    <div class="skills-list" id="skills-list"></div>
+                </section>
+
+                <!-- Education Section -->
+                <section class="glass-card content-section reveal" id="education">
+                    <div class="section-header">
+                        <span class="section-icon" aria-hidden="true">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                                <path d="M22 10v6M2 10l10-5 10 5-10 5z"></path>
+                                <path d="M6 12v5c3 3 9 3 12 0v-5"></path>
+                            </svg>
+                        </span>
+                        <h2 class="section-title" id="heading-education">Education &amp; Certifications</h2>
+                    </div>
+                    <div class="education-grid" id="education-list"></div>
+                </section>
+            </main>
+        </div>
+
+        <footer class="resume-footer">
+            <p id="footer-note"></p>
+        </footer>
+    </div>
+
+    <!-- Back to Top Button -->
+    <button type="button" class="back-to-top" id="back-to-top" aria-label="Back to top" hidden>
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="m18 15-6-6-6 6"></path>
+        </svg>
+    </button>
+
+    <!-- Clipboard Toast Notification -->
+    <div class="toast" id="toast" role="status" aria-live="polite" hidden></div>
+</body>
+</html>

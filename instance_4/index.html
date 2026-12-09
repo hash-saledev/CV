@@ -1,0 +1,286 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title id="meta-title">Julian Mercer, CFA — Director of Financial Planning &amp; Corporate Strategy</title>
+    <meta
+        id="meta-description"
+        name="description"
+        content="Microsoft Word-style executive CV of Julian Mercer, CFA — Director of Financial Planning & Corporate Strategy in Frankfurt am Main."
+    >
+    <link
+        rel="icon"
+        type="image/svg+xml"
+        href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Crect width='100' height='100' rx='20' fill='%23185abd'/%3E%3Ctext x='50' y='67' font-size='54' font-weight='700' font-family='Georgia,serif' fill='%23ffffff' text-anchor='middle'%3EW%3C/text%3E%3C/svg%3E"
+    >
+    <link rel="stylesheet" href="style.css">
+    <script src="translations.js" defer></script>
+    <script src="script.js" defer></script>
+</head>
+<body>
+    <!-- Subtle Desk Backdrop -->
+    <div class="desk-backdrop" aria-hidden="true"></div>
+
+    <!-- Word-Style Top Chrome & Ribbon Bar -->
+    <header class="word-chrome" role="banner">
+        <!-- Title Strip -->
+        <div class="word-titlebar">
+            <div class="word-titlebar-inner">
+                <div class="word-doc-identity">
+                    <span class="word-app-badge" aria-hidden="true">W</span>
+                    <span class="word-doc-title" id="word-file-name">CV_Julian_Mercer_CFA.docx</span>
+                    <span class="word-saved-pill" id="word-saved-badge">Saved · Local</span>
+                </div>
+
+                <div class="word-top-controls">
+                    <div class="lang-segmented" role="group" aria-label="Language selection">
+                        <button type="button" class="lang-btn" data-lang="ru" aria-pressed="false">RU</button>
+                        <button type="button" class="lang-btn active" data-lang="en" aria-pressed="true">EN</button>
+                        <button type="button" class="lang-btn" data-lang="ar" aria-pressed="false">AR</button>
+                    </div>
+
+                    <button type="button" class="word-pdf-btn" id="pdf-export-btn" aria-label="Export document to PDF">
+                        <svg class="btn-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                            <polyline points="6 9 6 2 18 2 18 9"></polyline>
+                            <path d="M6 18H4a2 2 0 0 1-2-2v-5a2 2 0 0 1 2-2h16a2 2 0 0 1 2 2v5a2 2 0 0 1-2 2h-2"></path>
+                            <rect x="6" y="14" width="12" height="8"></rect>
+                        </svg>
+                        <span id="pdf-btn-label">Download PDF</span>
+                    </button>
+
+                    <button
+                        type="button"
+                        class="mobile-ribbon-toggle"
+                        id="mobile-menu-btn"
+                        aria-expanded="false"
+                        aria-controls="mobile-drawer"
+                        aria-label="Open toolbar menu"
+                    >
+                        <svg class="icon-open" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true">
+                            <line x1="4" y1="6" x2="20" y2="6"></line>
+                            <line x1="4" y1="12" x2="20" y2="12"></line>
+                            <line x1="4" y1="18" x2="20" y2="18"></line>
+                        </svg>
+                        <svg class="icon-close" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true">
+                            <line x1="18" y1="6" x2="6" y2="18"></line>
+                            <line x1="6" y1="6" x2="18" y2="18"></line>
+                        </svg>
+                    </button>
+                </div>
+            </div>
+        </div>
+
+        <!-- Word Ribbon Toolbar -->
+        <div class="word-ribbon" aria-label="Document view toolbar">
+            <div class="word-ribbon-inner">
+                <div class="ribbon-group">
+                    <span class="ribbon-label" id="ribbon-view-label">Layout:</span>
+                    <button type="button" class="ribbon-btn active" id="view-print-btn" data-view="print" aria-pressed="true">
+                        Print Page
+                    </button>
+                    <button type="button" class="ribbon-btn" id="view-reading-btn" data-view="reading" aria-pressed="false">
+                        Full Width
+                    </button>
+                </div>
+
+                <span class="ribbon-divider" aria-hidden="true"></span>
+
+                <div class="ribbon-group">
+                    <button type="button" class="ribbon-btn" id="margin-guides-btn" aria-pressed="true">
+                        <span aria-hidden="true">¶</span>
+                        <span id="margin-guides-label">Margin Guides</span>
+                    </button>
+                </div>
+
+                <span class="ribbon-divider" aria-hidden="true"></span>
+
+                <div class="ribbon-group zoom-group">
+                    <span class="ribbon-label" id="ribbon-zoom-label">Zoom</span>
+                    <button type="button" class="zoom-step-btn" id="zoom-out-btn" aria-label="Zoom out">−</button>
+                    <span class="zoom-readout" id="zoom-readout">100%</span>
+                    <button type="button" class="zoom-step-btn" id="zoom-in-btn" aria-label="Zoom in">+</button>
+                </div>
+            </div>
+        </div>
+
+        <!-- Mobile Toolbar Drawer -->
+        <div class="mobile-drawer" id="mobile-drawer" hidden>
+            <div class="mobile-drawer-row">
+                <button type="button" class="word-pdf-btn word-pdf-btn-mobile" id="pdf-export-mobile-btn">
+                    <svg class="btn-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                        <polyline points="6 9 6 2 18 2 18 9"></polyline>
+                        <path d="M6 18H4a2 2 0 0 1-2-2v-5a2 2 0 0 1 2-2h16a2 2 0 0 1 2 2v5a2 2 0 0 1-2 2h-2"></path>
+                        <rect x="6" y="14" width="12" height="8"></rect>
+                    </svg>
+                    <span id="pdf-btn-mobile-label">Download PDF</span>
+                </button>
+            </div>
+            <div class="mobile-drawer-row mobile-view-row">
+                <button type="button" class="ribbon-btn active" id="mobile-view-print-btn" data-view="print">Print Page</button>
+                <button type="button" class="ribbon-btn" id="mobile-view-reading-btn" data-view="reading">Full Width</button>
+            </div>
+        </div>
+    </header>
+
+    <!-- Document Desk & A4 Paper Sheet -->
+    <main class="document-stage" id="document-stage">
+        <article class="word-page show-guides" id="word-page" aria-label="Curriculum Vitae Document">
+            <!-- Decorative Word Margin Corner Crop Marks -->
+            <span class="crop-mark crop-tl" aria-hidden="true"></span>
+            <span class="crop-mark crop-tr" aria-hidden="true"></span>
+            <span class="crop-mark crop-bl" aria-hidden="true"></span>
+            <span class="crop-mark crop-br" aria-hidden="true"></span>
+
+            <!-- Document Top Accent Line -->
+            <div class="doc-top-rule" aria-hidden="true"></div>
+
+            <!-- Document Header -->
+            <header class="doc-header reveal">
+                <div class="doc-header-text">
+                    <h1 class="doc-name" id="doc-name">Julian Mercer, CFA</h1>
+                    <p class="doc-role" id="doc-role">Director of Financial Planning &amp; Corporate Strategy (FP&amp;A)</p>
+                    <p class="doc-location" id="doc-location">Frankfurt am Main, Germany</p>
+
+                    <div class="doc-contact-grid">
+                        <div class="doc-contact-item">
+                            <a href="mailto:julian.mercer@mercer-finance.de" class="doc-contact-link" id="contact-email-link">
+                                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                                    <rect x="2" y="4" width="20" height="16" rx="2"></rect>
+                                    <path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"></path>
+                                </svg>
+                                <span class="ltr-value" id="value-email">julian.mercer@mercer-finance.de</span>
+                            </a>
+                            <button type="button" class="inline-copy-btn" data-copy-target="email" aria-label="Copy email">
+                                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                                    <rect x="9" y="9" width="13" height="13" rx="2"></rect>
+                                    <path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"></path>
+                                </svg>
+                            </button>
+                        </div>
+
+                        <div class="doc-contact-item">
+                            <a href="tel:+496971048320" class="doc-contact-link" id="contact-phone-link">
+                                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                                    <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.13.96.37 1.9.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.91.33 1.85.57 2.81.7A2 2 0 0 1 22 16.92z"></path>
+                                </svg>
+                                <span class="ltr-value" id="value-phone">+49 69 7104 8320</span>
+                            </a>
+                            <button type="button" class="inline-copy-btn" data-copy-target="phone" aria-label="Copy phone">
+                                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                                    <rect x="9" y="9" width="13" height="13" rx="2"></rect>
+                                    <path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"></path>
+                                </svg>
+                            </button>
+                        </div>
+
+                        <div class="doc-contact-item">
+                            <a href="https://mercer-advisory.de" target="_blank" rel="noopener noreferrer" class="doc-contact-link">
+                                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                                    <circle cx="12" cy="12" r="10"></circle>
+                                    <line x1="2" y1="12" x2="22" y2="12"></line>
+                                    <path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"></path>
+                                </svg>
+                                <span class="ltr-value" id="value-website">mercer-advisory.de</span>
+                            </a>
+                        </div>
+
+                        <div class="doc-contact-item">
+                            <span class="doc-contact-link">
+                                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                                    <path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"></path>
+                                    <rect x="2" y="9" width="4" height="12"></rect>
+                                    <circle cx="4" cy="4" r="2"></circle>
+                                </svg>
+                                <span class="ltr-value" id="value-linkedin">in/julian-mercer-cfa</span>
+                            </span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="doc-photo-box">
+                    <img
+                        id="candidate-photo"
+                        src="images/candidate-julian.jpg"
+                        alt="Julian Mercer, CFA"
+                        width="118"
+                        height="136"
+                    >
+                    <span class="doc-photo-fallback" id="avatar-fallback" hidden>JM</span>
+                </div>
+            </header>
+
+            <!-- Executive Summary + Highlights -->
+            <section class="doc-section reveal">
+                <h2 class="doc-section-title" id="heading-summary">Executive Summary</h2>
+                <p class="doc-paragraph" id="summary-text"></p>
+                <div class="doc-highlights" id="highlights-row"></div>
+            </section>
+
+            <!-- Professional Experience -->
+            <section class="doc-section reveal">
+                <h2 class="doc-section-title" id="heading-experience">Professional Experience</h2>
+                <div class="doc-exp-list" id="experience-list"></div>
+            </section>
+
+            <!-- Structured Word Skills Table -->
+            <section class="doc-section reveal">
+                <h2 class="doc-section-title" id="heading-skills-table">Core Competencies &amp; Technical Matrix</h2>
+                <div class="table-scroll-wrap">
+                    <table class="word-table" id="skills-table">
+                        <thead>
+                            <tr>
+                                <th scope="col" id="th-domain">Domain</th>
+                                <th scope="col" id="th-capabilities">Core Capabilities &amp; Deliverables</th>
+                                <th scope="col" id="th-proficiency">Level</th>
+                            </tr>
+                        </thead>
+                        <tbody id="skills-table-body"></tbody>
+                    </table>
+                </div>
+            </section>
+
+            <!-- Strategic Initiatives -->
+            <section class="doc-section reveal">
+                <h2 class="doc-section-title" id="heading-initiatives">Key Strategic Initiatives</h2>
+                <div class="doc-initiatives-grid" id="initiatives-list"></div>
+            </section>
+
+            <!-- Two-Column Education & Languages -->
+            <div class="doc-two-col reveal">
+                <section class="doc-section doc-section-compact">
+                    <h2 class="doc-section-title" id="heading-education">Education &amp; Professional Credentials</h2>
+                    <div class="doc-edu-list" id="education-list"></div>
+                </section>
+
+                <section class="doc-section doc-section-compact">
+                    <h2 class="doc-section-title" id="heading-languages">Languages</h2>
+                    <ul class="doc-lang-list" id="languages-list"></ul>
+                </section>
+            </div>
+
+            <footer class="doc-page-footer">
+                <span id="footer-note">Julian Mercer, CFA · Curriculum Vitae</span>
+            </footer>
+        </article>
+    </main>
+
+    <!-- Word Bottom Status Bar -->
+    <footer class="word-status-bar" aria-label="Document status">
+        <div class="word-status-inner">
+            <div class="status-left">
+                <span id="status-page">Page 1 of 1</span>
+                <span class="status-sep" aria-hidden="true">|</span>
+                <span id="status-words">0 words</span>
+                <span class="status-sep" aria-hidden="true">|</span>
+                <span id="status-lang">English (Business)</span>
+            </div>
+            <div class="status-right">
+                <span id="status-zoom">100%</span>
+            </div>
+        </div>
+    </footer>
+
+    <div class="toast" id="toast" role="status" aria-live="polite" hidden></div>
+</body>
+</html>
